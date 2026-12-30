@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.13.35818.85 d17.13
+VisualStudioVersion = 17.13.35818.85
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiscordBot", "DiscordBot\DiscordBot.csproj", "{1A2117E7-629C-4216-AF66-C6066777FE08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiscordBot.Services", "DiscordBot.Services\DiscordBot.Services.csproj", "{FB5EFF15-A5B5-4448-9CC6-5DB521DDA746}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiscordBot.Infrastructure", "DiscordBot.Infrastructure\DiscordBot.Infrastructure.csproj", "{DFBA42F8-E601-4AAF-91EE-0A33D7423C2F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +19,14 @@ Global
 		{1A2117E7-629C-4216-AF66-C6066777FE08}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1A2117E7-629C-4216-AF66-C6066777FE08}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1A2117E7-629C-4216-AF66-C6066777FE08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB5EFF15-A5B5-4448-9CC6-5DB521DDA746}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB5EFF15-A5B5-4448-9CC6-5DB521DDA746}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB5EFF15-A5B5-4448-9CC6-5DB521DDA746}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB5EFF15-A5B5-4448-9CC6-5DB521DDA746}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DFBA42F8-E601-4AAF-91EE-0A33D7423C2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFBA42F8-E601-4AAF-91EE-0A33D7423C2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFBA42F8-E601-4AAF-91EE-0A33D7423C2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFBA42F8-E601-4AAF-91EE-0A33D7423C2F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

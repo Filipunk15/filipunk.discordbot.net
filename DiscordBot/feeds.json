@@ -1,0 +1,10 @@
+[
+  {
+    "Title": ".NET Blog",
+    "Url": "https://devblogs.microsoft.com/dotnet/feed/"
+  },
+  {
+    "Title": "JetBrains .NET Tools",
+    "Url": "https://blog.jetbrains.com/dotnet/feed/"
+  }
+]
