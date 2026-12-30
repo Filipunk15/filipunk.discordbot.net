@@ -1,0 +1,12 @@
+# Build
+[Bb]in/
+[Oo]bj/
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# Tajné hodnoty
+.env
